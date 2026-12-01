@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30 23:15:11 CST",
-  "date": "November 30, 2026",
+  "generated_at": "2026-12-01 02:49:48 CST",
+  "date": "December 01, 2026",
   "total_games": 45,
   "picks": [
     {
@@ -11,8 +11,8 @@
       "confidence": "High",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": 124,
-      "moneyline_home": -147
+      "moneyline_away": 120,
+      "moneyline_home": -142
     },
     {
       "away_team": "Boston College",
@@ -77,8 +77,8 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 1500,
-      "moneyline_home": -3333
+      "moneyline_away": 1300,
+      "moneyline_home": -2499
     },
     {
       "away_team": "Little Rock",
@@ -110,8 +110,8 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 330,
-      "moneyline_home": -416
+      "moneyline_away": 370,
+      "moneyline_home": -476
     },
     {
       "away_team": "Brown",
@@ -165,8 +165,8 @@
       "confidence": "High",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": 195,
-      "moneyline_home": -238
+      "moneyline_away": 204,
+      "moneyline_home": -250
     },
     {
       "away_team": "Furman",
@@ -297,8 +297,8 @@
       "confidence": "High",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": -147,
-      "moneyline_home": 124
+      "moneyline_away": -153,
+      "moneyline_home": 129
     },
     {
       "away_team": "Pepperdine",
@@ -363,8 +363,8 @@
       "confidence": "High",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": 260,
-      "moneyline_home": -322
+      "moneyline_away": 285,
+      "moneyline_home": -357
     },
     {
       "away_team": "UT Arlington",
@@ -407,8 +407,8 @@
       "confidence": "Medium",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": -294,
-      "moneyline_home": 235
+      "moneyline_away": -277,
+      "moneyline_home": 225
     },
     {
       "away_team": "Syracuse",
@@ -462,8 +462,8 @@
       "confidence": "High",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": 220,
-      "moneyline_home": -270
+      "moneyline_away": 195,
+      "moneyline_home": -238
     },
     {
       "away_team": "Hofstra",
@@ -495,8 +495,8 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 600,
-      "moneyline_home": -909
+      "moneyline_away": 575,
+      "moneyline_home": -833
     }
   ]
 }
