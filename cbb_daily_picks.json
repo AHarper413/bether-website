@@ -1,85 +1,8 @@
 {
-  "generated_at": "2026-12-06 16:06:55 CST",
+  "generated_at": "2026-12-06 18:56:50 CST",
   "date": "December 06, 2026",
-  "total_games": 11,
+  "total_games": 4,
   "picks": [
-    {
-      "away_team": "Brown",
-      "home_team": "Central Connecticut State",
-      "predicted_winner": "Central Connecticut State",
-      "win_probability": 57.0,
-      "confidence": "Medium",
-      "ev_rating": "Neutral",
-      "spread": 0,
-      "moneyline_away": 900,
-      "moneyline_home": -1999
-    },
-    {
-      "away_team": "Murray State",
-      "home_team": "Georgia Tech",
-      "predicted_winner": "Murray State",
-      "win_probability": 63.1,
-      "confidence": "Medium",
-      "ev_rating": "Neutral",
-      "spread": 0,
-      "moneyline_away": -9999,
-      "moneyline_home": 2500
-    },
-    {
-      "away_team": "Louisiana Tech",
-      "home_team": "Jacksonville State",
-      "predicted_winner": "Jacksonville State",
-      "win_probability": 59.0,
-      "confidence": "Medium",
-      "ev_rating": "Positive EV",
-      "spread": 0,
-      "moneyline_away": -125,
-      "moneyline_home": -105
-    },
-    {
-      "away_team": "Longwood",
-      "home_team": "James Madison",
-      "predicted_winner": "James Madison",
-      "win_probability": 63.9,
-      "confidence": "Medium",
-      "ev_rating": "Neutral",
-      "spread": 0,
-      "moneyline_away": 470,
-      "moneyline_home": -769
-    },
-    {
-      "away_team": "North Dakota State",
-      "home_team": "Washington State",
-      "predicted_winner": "Washington State",
-      "win_probability": 52.8,
-      "confidence": "Low",
-      "ev_rating": "Neutral",
-      "spread": 0,
-      "moneyline_away": 240,
-      "moneyline_home": -333
-    },
-    {
-      "away_team": "Pacific",
-      "home_team": "Stanford",
-      "predicted_winner": "Stanford",
-      "win_probability": 56.7,
-      "confidence": "Medium",
-      "ev_rating": "Neutral",
-      "spread": 0,
-      "moneyline_away": 250,
-      "moneyline_home": -344
-    },
-    {
-      "away_team": "Kansas",
-      "home_team": "Missouri",
-      "predicted_winner": "Kansas",
-      "win_probability": 73.9,
-      "confidence": "High",
-      "ev_rating": "Positive EV",
-      "spread": 0,
-      "moneyline_away": -277,
-      "moneyline_home": 210
-    },
     {
       "away_team": "Tulsa",
       "home_team": "Missouri State",
@@ -88,8 +11,8 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": -666,
-      "moneyline_home": 470
+      "moneyline_away": -2499,
+      "moneyline_home": 1100
     },
     {
       "away_team": "NC State",
@@ -99,8 +22,8 @@
       "confidence": "Medium",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": 179,
-      "moneyline_home": -217
+      "moneyline_away": 500,
+      "moneyline_home": -769
     },
     {
       "away_team": "Vanderbilt",
