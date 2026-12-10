@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09 23:20:08 CST",
-  "date": "December 09, 2026",
+  "generated_at": "2026-12-10 02:03:22 CST",
+  "date": "December 10, 2026",
   "total_games": 11,
   "picks": [
     {
@@ -110,8 +110,8 @@
       "confidence": "Low",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": -131,
-      "moneyline_home": 108
+      "moneyline_away": -126,
+      "moneyline_home": 104
     },
     {
       "away_team": "Southeastern Louisiana",
