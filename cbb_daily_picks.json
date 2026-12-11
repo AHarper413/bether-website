@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 01:21:30 CST",
+  "generated_at": "2026-12-11 03:34:03 CST",
   "date": "December 11, 2026",
   "total_games": 15,
   "picks": [
@@ -55,8 +55,8 @@
       "confidence": "Low",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": -105,
-      "moneyline_home": -113
+      "moneyline_away": -109,
+      "moneyline_home": -109
     },
     {
       "away_team": "Grand Canyon",
@@ -88,8 +88,8 @@
       "confidence": "Low",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": -312,
-      "moneyline_home": 254
+      "moneyline_away": -303,
+      "moneyline_home": 245
     },
     {
       "away_team": "Montana State",
