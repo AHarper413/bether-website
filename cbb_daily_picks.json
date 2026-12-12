@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 01:17:40 CST",
+  "generated_at": "2026-12-12 04:00:10 CST",
   "date": "December 12, 2026",
   "total_games": 79,
   "picks": [
@@ -33,8 +33,8 @@
       "confidence": "Medium",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 152,
-      "moneyline_home": -185
+      "moneyline_away": 156,
+      "moneyline_home": -192
     },
     {
       "away_team": "North Carolina",
@@ -88,8 +88,8 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": -416,
-      "moneyline_home": 324
+      "moneyline_away": -333,
+      "moneyline_home": 264
     },
     {
       "away_team": "Dartmouth",
@@ -132,8 +132,8 @@
       "confidence": "Low",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": -114,
-      "moneyline_home": -105
+      "moneyline_away": -113,
+      "moneyline_home": -106
     },
     {
       "away_team": "Minnesota",
@@ -539,8 +539,8 @@
       "confidence": "High",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": 119,
-      "moneyline_home": -142
+      "moneyline_away": 124,
+      "moneyline_home": -149
     },
     {
       "away_team": "Kansas City",
@@ -730,17 +730,6 @@
       "moneyline_home": 177
     },
     {
-      "away_team": "Murray State",
-      "home_team": "Santa Clara",
-      "predicted_winner": "Santa Clara",
-      "win_probability": 70.1,
-      "confidence": "High",
-      "ev_rating": "Positive EV",
-      "spread": 0,
-      "moneyline_away": -175,
-      "moneyline_home": 144
-    },
-    {
       "away_team": "Samford",
       "home_team": "Presbyterian",
       "predicted_winner": "Presbyterian",
@@ -871,6 +860,17 @@
       "spread": 0,
       "moneyline_away": 740,
       "moneyline_home": -1111
+    },
+    {
+      "away_team": "Murray State",
+      "home_team": "Santa Clara",
+      "predicted_winner": "Santa Clara",
+      "win_probability": 70.1,
+      "confidence": "High",
+      "ev_rating": "Positive EV",
+      "spread": 0,
+      "moneyline_away": -175,
+      "moneyline_home": 144
     }
   ]
 }
