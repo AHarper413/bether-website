@@ -1,30 +1,8 @@
 {
-  "generated_at": "2026-12-12 23:44:43 CST",
-  "date": "December 12, 2026",
-  "total_games": 25,
+  "generated_at": "2026-12-13 01:51:49 CST",
+  "date": "December 13, 2026",
+  "total_games": 23,
   "picks": [
-    {
-      "away_team": "Murray State",
-      "home_team": "Santa Clara",
-      "predicted_winner": "Santa Clara",
-      "win_probability": 70.1,
-      "confidence": "High",
-      "ev_rating": "Positive EV",
-      "spread": 0,
-      "moneyline_away": -294,
-      "moneyline_home": 221
-    },
-    {
-      "away_team": "Southeastern Louisiana",
-      "home_team": "Hawaii",
-      "predicted_winner": "Hawaii",
-      "win_probability": 84.5,
-      "confidence": "High",
-      "ev_rating": "Neutral",
-      "spread": 0,
-      "moneyline_away": 450,
-      "moneyline_home": -714
-    },
     {
       "away_team": "Alcorn State",
       "home_team": "Florida Gulf Coast",
@@ -33,7 +11,7 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 1539,
+      "moneyline_away": 1780,
       "moneyline_home": -3333
     },
     {
@@ -110,8 +88,8 @@
       "confidence": "High",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": 181,
-      "moneyline_home": -222
+      "moneyline_away": 190,
+      "moneyline_home": -232
     },
     {
       "away_team": "Abilene Christian",
@@ -165,8 +143,8 @@
       "confidence": "High",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": -107,
-      "moneyline_home": -113
+      "moneyline_away": 102,
+      "moneyline_home": -123
     },
     {
       "away_team": "Eastern Washington",
