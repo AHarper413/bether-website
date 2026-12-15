@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15 05:44:45 CST",
+  "generated_at": "2026-12-15 08:33:14 CST",
   "date": "December 15, 2026",
-  "total_games": 26,
+  "total_games": 25,
   "picks": [
     {
       "away_team": "Siena",
@@ -11,8 +11,8 @@
       "confidence": "Medium",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": -263,
-      "moneyline_home": 215
+      "moneyline_away": -285,
+      "moneyline_home": 229
     },
     {
       "away_team": "North Alabama",
@@ -22,8 +22,8 @@
       "confidence": "Medium",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": -121,
-      "moneyline_home": 100
+      "moneyline_away": -104,
+      "moneyline_home": -116
     },
     {
       "away_team": "Stony Brook",
@@ -33,7 +33,7 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 1700,
+      "moneyline_away": 1560,
       "moneyline_home": -3333
     },
     {
@@ -44,7 +44,7 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 4500,
+      "moneyline_away": 3500,
       "moneyline_home": -9999
     },
     {
@@ -55,8 +55,8 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 730,
-      "moneyline_home": -1111
+      "moneyline_away": 700,
+      "moneyline_home": -999
     },
     {
       "away_team": "Texas-Rio Grande Valley",
@@ -66,8 +66,8 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 576,
-      "moneyline_home": -769
+      "moneyline_away": 660,
+      "moneyline_home": -909
     },
     {
       "away_team": "Delaware",
@@ -99,8 +99,8 @@
       "confidence": "High",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": 250,
-      "moneyline_home": -312
+      "moneyline_away": 262,
+      "moneyline_home": -322
     },
     {
       "away_team": "Indiana State",
@@ -110,8 +110,8 @@
       "confidence": "Medium",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 564,
-      "moneyline_home": -769
+      "moneyline_away": 522,
+      "moneyline_home": -714
     },
     {
       "away_team": "North Carolina",
@@ -132,7 +132,7 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 4000,
+      "moneyline_away": 2600,
       "moneyline_home": -9999
     },
     {
@@ -143,7 +143,7 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 2000,
+      "moneyline_away": 1920,
       "moneyline_home": -4999
     },
     {
@@ -165,8 +165,8 @@
       "confidence": "High",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": 152,
-      "moneyline_home": -185
+      "moneyline_away": 158,
+      "moneyline_home": -192
     },
     {
       "away_team": "Middle Tennessee",
@@ -187,8 +187,8 @@
       "confidence": "High",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": -166,
-      "moneyline_home": 139
+      "moneyline_away": -172,
+      "moneyline_home": 142
     },
     {
       "away_team": "Jackson State",
@@ -231,8 +231,8 @@
       "confidence": "High",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": -217,
-      "moneyline_home": 177
+      "moneyline_away": -227,
+      "moneyline_home": 184
     },
     {
       "away_team": "Cal Poly",
@@ -242,8 +242,8 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 1160,
-      "moneyline_home": -1999
+      "moneyline_away": 1060,
+      "moneyline_home": -1666
     },
     {
       "away_team": "Clemson",
@@ -257,17 +257,6 @@
       "moneyline_home": -161
     },
     {
-      "away_team": "Gardner-Webb",
-      "home_team": "Wake Forest",
-      "predicted_winner": "Wake Forest",
-      "win_probability": 86.8,
-      "confidence": "High",
-      "ev_rating": "Neutral",
-      "spread": 0,
-      "moneyline_away": 4000,
-      "moneyline_home": -9999
-    },
-    {
       "away_team": "Mercer",
       "home_team": "New Mexico",
       "predicted_winner": "New Mexico",
@@ -275,8 +264,8 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 2000,
-      "moneyline_home": -4999
+      "moneyline_away": 1880,
+      "moneyline_home": -3333
     },
     {
       "away_team": "Austin Peay",
