@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16 02:53:20 CST",
+  "generated_at": "2026-12-16 16:25:50 CST",
   "date": "December 16, 2026",
-  "total_games": 37,
+  "total_games": 39,
   "picks": [
     {
       "away_team": "Norfolk State",
@@ -11,8 +11,19 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 458,
+      "moneyline_away": 463,
       "moneyline_home": -625
+    },
+    {
+      "away_team": "West Georgia",
+      "home_team": "Georgia",
+      "predicted_winner": "Georgia",
+      "win_probability": 85.5,
+      "confidence": "High",
+      "ev_rating": "Neutral",
+      "spread": 0,
+      "moneyline_away": 3900,
+      "moneyline_home": -9999
     },
     {
       "away_team": "Akron",
@@ -22,8 +33,8 @@
       "confidence": "High",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": -181,
-      "moneyline_home": 150
+      "moneyline_away": -188,
+      "moneyline_home": 154
     },
     {
       "away_team": "Dartmouth",
@@ -33,8 +44,8 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 399,
-      "moneyline_home": -526
+      "moneyline_away": 430,
+      "moneyline_home": -555
     },
     {
       "away_team": "Sacred Heart",
@@ -44,7 +55,7 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 2100,
+      "moneyline_away": 1900,
       "moneyline_home": -4999
     },
     {
@@ -55,8 +66,8 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 272,
-      "moneyline_home": -344
+      "moneyline_away": 347,
+      "moneyline_home": -434
     },
     {
       "away_team": "Saint Peter's",
@@ -77,8 +88,8 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": -322,
-      "moneyline_home": 257
+      "moneyline_away": -357,
+      "moneyline_home": 279
     },
     {
       "away_team": "Alabama State",
@@ -88,8 +99,8 @@
       "confidence": "Medium",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 156,
-      "moneyline_home": -188
+      "moneyline_away": 170,
+      "moneyline_home": -208
     },
     {
       "away_team": "Albany (NY)",
@@ -99,8 +110,8 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 1620,
-      "moneyline_home": -3333
+      "moneyline_away": 1300,
+      "moneyline_home": -1999
     },
     {
       "away_team": "Ohio",
@@ -110,8 +121,8 @@
       "confidence": "Medium",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": -200,
-      "moneyline_home": 165
+      "moneyline_away": -208,
+      "moneyline_home": 171
     },
     {
       "away_team": "Miami (OH)",
@@ -121,8 +132,8 @@
       "confidence": "High",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": -133,
-      "moneyline_home": 110
+      "moneyline_away": -128,
+      "moneyline_home": 106
     },
     {
       "away_team": "USC Upstate",
@@ -143,8 +154,8 @@
       "confidence": "High",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": 137,
-      "moneyline_home": -166
+      "moneyline_away": 120,
+      "moneyline_home": -144
     },
     {
       "away_team": "Coastal Carolina",
@@ -154,8 +165,8 @@
       "confidence": "Low",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 121,
-      "moneyline_home": -147
+      "moneyline_away": 114,
+      "moneyline_home": -136
     },
     {
       "away_team": "Longwood",
@@ -165,8 +176,8 @@
       "confidence": "High",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": 116,
-      "moneyline_home": -140
+      "moneyline_away": 181,
+      "moneyline_home": -222
     },
     {
       "away_team": "Florida International",
@@ -176,7 +187,7 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 1240,
+      "moneyline_away": 1180,
       "moneyline_home": -1999
     },
     {
@@ -198,8 +209,8 @@
       "confidence": "Low",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 280,
-      "moneyline_home": -357
+      "moneyline_away": 273,
+      "moneyline_home": -344
     },
     {
       "away_team": "Old Dominion",
@@ -209,8 +220,8 @@
       "confidence": "High",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": 108,
-      "moneyline_home": -131
+      "moneyline_away": 117,
+      "moneyline_home": -140
     },
     {
       "away_team": "Maryland-Eastern Shore",
@@ -224,6 +235,17 @@
       "moneyline_home": -9999
     },
     {
+      "away_team": "Northern Arizona",
+      "home_team": "West Virginia",
+      "predicted_winner": "West Virginia",
+      "win_probability": 81.4,
+      "confidence": "High",
+      "ev_rating": "Neutral",
+      "spread": 0,
+      "moneyline_away": 3200,
+      "moneyline_home": -9999
+    },
+    {
       "away_team": "Oakland",
       "home_team": "Toledo",
       "predicted_winner": "Oakland",
@@ -231,8 +253,8 @@
       "confidence": "Low",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": 186,
-      "moneyline_home": -227
+      "moneyline_away": 200,
+      "moneyline_home": -250
     },
     {
       "away_team": "UNC Asheville",
@@ -242,8 +264,8 @@
       "confidence": "Medium",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 324,
-      "moneyline_home": -416
+      "moneyline_away": 301,
+      "moneyline_home": -384
     },
     {
       "away_team": "Stetson",
@@ -253,7 +275,7 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 1240,
+      "moneyline_away": 1160,
       "moneyline_home": -1999
     },
     {
@@ -264,7 +286,7 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 670,
+      "moneyline_away": 630,
       "moneyline_home": -909
     },
     {
@@ -275,8 +297,8 @@
       "confidence": "Low",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 830,
-      "moneyline_home": -1249
+      "moneyline_away": 890,
+      "moneyline_home": -1428
     },
     {
       "away_team": "South Alabama",
@@ -286,8 +308,8 @@
       "confidence": "Medium",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 234,
-      "moneyline_home": -294
+      "moneyline_away": 262,
+      "moneyline_home": -333
     },
     {
       "away_team": "Bellarmine",
@@ -297,8 +319,8 @@
       "confidence": "Low",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": -147,
-      "moneyline_home": 121
+      "moneyline_away": -140,
+      "moneyline_home": 116
     },
     {
       "away_team": "Louisiana-Monroe",
@@ -308,8 +330,8 @@
       "confidence": "Medium",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 330,
-      "moneyline_home": -416
+      "moneyline_away": 396,
+      "moneyline_home": -526
     },
     {
       "away_team": "Mercyhurst",
@@ -319,7 +341,7 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 940,
+      "moneyline_away": 930,
       "moneyline_home": -1428
     },
     {
@@ -330,8 +352,8 @@
       "confidence": "Medium",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": 830,
-      "moneyline_home": -1249
+      "moneyline_away": 769,
+      "moneyline_home": -1111
     },
     {
       "away_team": "Oral Roberts",
@@ -341,8 +363,8 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 2600,
-      "moneyline_home": -9999
+      "moneyline_away": 2200,
+      "moneyline_home": -4999
     },
     {
       "away_team": "Louisiana Tech",
@@ -352,8 +374,8 @@
       "confidence": "High",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": -135,
-      "moneyline_home": 112
+      "moneyline_away": -163,
+      "moneyline_home": 136
     },
     {
       "away_team": "San Francisco",
@@ -363,8 +385,8 @@
       "confidence": "High",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": 321,
-      "moneyline_home": -400
+      "moneyline_away": 333,
+      "moneyline_home": -416
     },
     {
       "away_team": "Utah Valley",
@@ -374,8 +396,8 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 1019,
-      "moneyline_home": -1666
+      "moneyline_away": 980,
+      "moneyline_home": -1428
     },
     {
       "away_team": "Memphis",
@@ -396,7 +418,7 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 484,
+      "moneyline_away": 486,
       "moneyline_home": -666
     },
     {
@@ -407,7 +429,7 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 4700,
+      "moneyline_away": 3200,
       "moneyline_home": -9999
     }
   ]
