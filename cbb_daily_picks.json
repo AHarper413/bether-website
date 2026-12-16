@@ -1,8 +1,19 @@
 {
-  "generated_at": "2026-12-16 01:13:30 CST",
+  "generated_at": "2026-12-16 02:53:20 CST",
   "date": "December 16, 2026",
-  "total_games": 35,
+  "total_games": 37,
   "picks": [
+    {
+      "away_team": "Norfolk State",
+      "home_team": "Columbia",
+      "predicted_winner": "Columbia",
+      "win_probability": 81.1,
+      "confidence": "High",
+      "ev_rating": "Neutral",
+      "spread": 0,
+      "moneyline_away": 458,
+      "moneyline_home": -625
+    },
     {
       "away_team": "Akron",
       "home_team": "Buffalo",
@@ -81,6 +92,17 @@
       "moneyline_home": -188
     },
     {
+      "away_team": "Albany (NY)",
+      "home_team": "St. Bonaventure",
+      "predicted_winner": "St. Bonaventure",
+      "win_probability": 80.9,
+      "confidence": "High",
+      "ev_rating": "Neutral",
+      "spread": 0,
+      "moneyline_away": 1620,
+      "moneyline_home": -3333
+    },
+    {
       "away_team": "Ohio",
       "home_team": "Ball State",
       "predicted_winner": "Ohio",
@@ -88,8 +110,8 @@
       "confidence": "Medium",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": -192,
-      "moneyline_home": 159
+      "moneyline_away": -200,
+      "moneyline_home": 165
     },
     {
       "away_team": "Miami (OH)",
@@ -143,8 +165,8 @@
       "confidence": "High",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": 173,
-      "moneyline_home": -212
+      "moneyline_away": 116,
+      "moneyline_home": -140
     },
     {
       "away_team": "Florida International",
@@ -363,8 +385,8 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 840,
-      "moneyline_home": -1249
+      "moneyline_away": 919,
+      "moneyline_home": -1428
     },
     {
       "away_team": "Portland",
@@ -385,7 +407,7 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 3900,
+      "moneyline_away": 4700,
       "moneyline_home": -9999
     }
   ]
