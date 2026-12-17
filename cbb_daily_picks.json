@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17 13:26:41 CST",
+  "generated_at": "2026-12-17 16:39:37 CST",
   "date": "December 17, 2026",
-  "total_games": 12,
+  "total_games": 13,
   "picks": [
     {
       "away_team": "Illinois State",
@@ -55,8 +55,8 @@
       "confidence": "Medium",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": -101,
-      "moneyline_home": -119
+      "moneyline_away": -114,
+      "moneyline_home": -105
     },
     {
       "away_team": "North Carolina A&T",
@@ -110,7 +110,7 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 2900,
+      "moneyline_away": 3400,
       "moneyline_home": -9999
     },
     {
@@ -125,6 +125,17 @@
       "moneyline_home": -4999
     },
     {
+      "away_team": "Missouri",
+      "home_team": "Indiana",
+      "predicted_winner": "Indiana",
+      "win_probability": 78.9,
+      "confidence": "High",
+      "ev_rating": "Neutral",
+      "spread": 0,
+      "moneyline_away": 322,
+      "moneyline_home": -400
+    },
+    {
       "away_team": "High Point",
       "home_team": "LSU",
       "predicted_winner": "High Point",
@@ -132,7 +143,7 @@
       "confidence": "High",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": 326,
+      "moneyline_away": 325,
       "moneyline_home": -416
     }
   ]
