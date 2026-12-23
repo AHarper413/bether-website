@@ -1,41 +1,8 @@
 {
-  "generated_at": "2026-12-23 14:16:38 CST",
+  "generated_at": "2026-12-23 17:38:46 CST",
   "date": "December 23, 2026",
-  "total_games": 8,
+  "total_games": 5,
   "picks": [
-    {
-      "away_team": "Ohio",
-      "home_team": "Robert Morris",
-      "predicted_winner": "Robert Morris",
-      "win_probability": 57.2,
-      "confidence": "Medium",
-      "ev_rating": "Positive EV",
-      "spread": 0,
-      "moneyline_away": -3333,
-      "moneyline_home": 1400
-    },
-    {
-      "away_team": "Georgetown",
-      "home_team": "Connecticut",
-      "predicted_winner": "Connecticut",
-      "win_probability": 82.5,
-      "confidence": "High",
-      "ev_rating": "Neutral",
-      "spread": 0,
-      "moneyline_away": 1680,
-      "moneyline_home": -4999
-    },
-    {
-      "away_team": "Boise State",
-      "home_team": "New Mexico",
-      "predicted_winner": "New Mexico",
-      "win_probability": 54.7,
-      "confidence": "Low",
-      "ev_rating": "Neutral",
-      "spread": 0,
-      "moneyline_away": 129,
-      "moneyline_home": -158
-    },
     {
       "away_team": "Marquette",
       "home_team": "Butler",
@@ -44,8 +11,8 @@
       "confidence": "High",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": -384,
-      "moneyline_home": 303
+      "moneyline_away": -526,
+      "moneyline_home": 365
     },
     {
       "away_team": "Santa Clara",
@@ -55,8 +22,8 @@
       "confidence": "High",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": 127,
-      "moneyline_home": -153
+      "moneyline_away": -142,
+      "moneyline_home": 110
     },
     {
       "away_team": "Southeastern Louisiana",
