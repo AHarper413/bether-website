@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 13:15:41 CST",
+  "generated_at": "2026-12-27 16:46:10 CST",
   "date": "December 27, 2026",
   "total_games": 5,
   "picks": [
@@ -11,7 +11,7 @@
       "confidence": "Medium",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": 730,
+      "moneyline_away": 690,
       "moneyline_home": -999
     },
     {
@@ -33,8 +33,8 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 630,
-      "moneyline_home": -909
+      "moneyline_away": 730,
+      "moneyline_home": -1111
     },
     {
       "away_team": "Washington State",
