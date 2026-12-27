@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-23 17:38:46 CST",
-  "date": "December 23, 2026",
+  "generated_at": "2026-12-27 13:15:41 CST",
+  "date": "December 27, 2026",
   "total_games": 5,
   "picks": [
     {
-      "away_team": "Marquette",
-      "home_team": "Butler",
-      "predicted_winner": "Butler",
-      "win_probability": 75.8,
-      "confidence": "High",
+      "away_team": "Charleston Southern",
+      "home_team": "Old Dominion",
+      "predicted_winner": "Charleston Southern",
+      "win_probability": 55.3,
+      "confidence": "Medium",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": -526,
-      "moneyline_home": 365
+      "moneyline_away": 730,
+      "moneyline_home": -999
     },
     {
-      "away_team": "Santa Clara",
-      "home_team": "Oregon State",
-      "predicted_winner": "Santa Clara",
-      "win_probability": 77.3,
-      "confidence": "High",
-      "ev_rating": "Positive EV",
-      "spread": 0,
-      "moneyline_away": -142,
-      "moneyline_home": 110
-    },
-    {
-      "away_team": "Southeastern Louisiana",
-      "home_team": "Dayton",
-      "predicted_winner": "Dayton",
-      "win_probability": 85.2,
+      "away_team": "Campbell",
+      "home_team": "Mississippi State",
+      "predicted_winner": "Mississippi State",
+      "win_probability": 74.6,
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 1180,
+      "moneyline_away": 1220,
       "moneyline_home": -1999
     },
     {
-      "away_team": "Idaho",
-      "home_team": "Arizona State",
-      "predicted_winner": "Arizona State",
-      "win_probability": 67.7,
+      "away_team": "Stetson",
+      "home_team": "Central Arkansas",
+      "predicted_winner": "Central Arkansas",
+      "win_probability": 84.3,
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 2000,
-      "moneyline_home": -4999
+      "moneyline_away": 630,
+      "moneyline_home": -909
     },
     {
-      "away_team": "St. John's (NY)",
-      "home_team": "Seton Hall",
-      "predicted_winner": "St. John's (NY)",
-      "win_probability": 71.4,
+      "away_team": "Washington State",
+      "home_team": "LSU",
+      "predicted_winner": "Washington State",
+      "win_probability": 55.9,
+      "confidence": "Medium",
+      "ev_rating": "Positive EV",
+      "spread": 0,
+      "moneyline_away": 1739,
+      "moneyline_home": -3333
+    },
+    {
+      "away_team": "Cornell",
+      "home_team": "Washington",
+      "predicted_winner": "Washington",
+      "win_probability": 74.6,
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": -344,
-      "moneyline_home": 278
+      "moneyline_away": 730,
+      "moneyline_home": -999
     }
   ]
 }
