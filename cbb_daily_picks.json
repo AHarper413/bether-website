@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27 16:46:10 CST",
-  "date": "December 27, 2026",
-  "total_games": 5,
+  "generated_at": "2026-12-28 17:59:30 CST",
+  "date": "December 28, 2026",
+  "total_games": 19,
   "picks": [
     {
       "away_team": "Charleston Southern",
@@ -11,19 +11,8 @@
       "confidence": "Medium",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": 690,
-      "moneyline_home": -999
-    },
-    {
-      "away_team": "Campbell",
-      "home_team": "Mississippi State",
-      "predicted_winner": "Mississippi State",
-      "win_probability": 74.6,
-      "confidence": "High",
-      "ev_rating": "Neutral",
-      "spread": 0,
-      "moneyline_away": 1220,
-      "moneyline_home": -1999
+      "moneyline_away": 700,
+      "moneyline_home": -1249
     },
     {
       "away_team": "Stetson",
@@ -33,8 +22,19 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 730,
+      "moneyline_away": 780,
       "moneyline_home": -1111
+    },
+    {
+      "away_team": "Campbell",
+      "home_team": "Mississippi State",
+      "predicted_winner": "Mississippi State",
+      "win_probability": 74.6,
+      "confidence": "High",
+      "ev_rating": "Neutral",
+      "spread": 0,
+      "moneyline_away": 1320,
+      "moneyline_home": -2499
     },
     {
       "away_team": "Washington State",
@@ -44,8 +44,30 @@
       "confidence": "Medium",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": 1739,
+      "moneyline_away": 1900,
       "moneyline_home": -3333
+    },
+    {
+      "away_team": "Louisiana-Monroe",
+      "home_team": "Oklahoma",
+      "predicted_winner": "Oklahoma",
+      "win_probability": 84.3,
+      "confidence": "High",
+      "ev_rating": "Neutral",
+      "spread": 0,
+      "moneyline_away": 2600,
+      "moneyline_home": -9999
+    },
+    {
+      "away_team": "West Florida Argonauts",
+      "home_team": "Tarleton State",
+      "predicted_winner": "Tarleton State",
+      "win_probability": 67.5,
+      "confidence": "High",
+      "ev_rating": "Neutral",
+      "spread": 0,
+      "moneyline_away": 294,
+      "moneyline_home": -370
     },
     {
       "away_team": "Cornell",
@@ -55,8 +77,140 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 730,
-      "moneyline_home": -999
+      "moneyline_away": 1019,
+      "moneyline_home": -1666
+    },
+    {
+      "away_team": "Virginia",
+      "home_team": "Clemson",
+      "predicted_winner": "Virginia",
+      "win_probability": 59.7,
+      "confidence": "Medium",
+      "ev_rating": "Neutral",
+      "spread": 0,
+      "moneyline_away": -454,
+      "moneyline_home": 359
+    },
+    {
+      "away_team": "Syracuse",
+      "home_team": "Florida State",
+      "predicted_winner": "Syracuse",
+      "win_probability": 60.2,
+      "confidence": "Medium",
+      "ev_rating": "Positive EV",
+      "spread": 0,
+      "moneyline_away": -111,
+      "moneyline_home": -107
+    },
+    {
+      "away_team": "Northern Iowa",
+      "home_team": "Belmont",
+      "predicted_winner": "Belmont",
+      "win_probability": 57.1,
+      "confidence": "Medium",
+      "ev_rating": "Neutral",
+      "spread": 0,
+      "moneyline_away": 225,
+      "moneyline_home": -277
+    },
+    {
+      "away_team": "Drake",
+      "home_team": "Indiana State",
+      "predicted_winner": "Drake",
+      "win_probability": 59.8,
+      "confidence": "Medium",
+      "ev_rating": "Neutral",
+      "spread": 0,
+      "moneyline_away": -208,
+      "moneyline_home": 172
+    },
+    {
+      "away_team": "Siena",
+      "home_team": "Fairfield",
+      "predicted_winner": "Siena",
+      "win_probability": 56.2,
+      "confidence": "Medium",
+      "ev_rating": "Neutral",
+      "spread": 0,
+      "moneyline_away": -175,
+      "moneyline_home": 144
+    },
+    {
+      "away_team": "Seattle",
+      "home_team": "Illinois",
+      "predicted_winner": "Illinois",
+      "win_probability": 83.7,
+      "confidence": "High",
+      "ev_rating": "Neutral",
+      "spread": 0,
+      "moneyline_away": 3600,
+      "moneyline_home": -9999
+    },
+    {
+      "away_team": "Iona",
+      "home_team": "Merrimack",
+      "predicted_winner": "Merrimack",
+      "win_probability": 50.7,
+      "confidence": "Low",
+      "ev_rating": "Neutral",
+      "spread": 0,
+      "moneyline_away": 154,
+      "moneyline_home": -188
+    },
+    {
+      "away_team": "Marist",
+      "home_team": "Mount St. Mary's",
+      "predicted_winner": "Marist",
+      "win_probability": 73.8,
+      "confidence": "High",
+      "ev_rating": "Positive EV",
+      "spread": 0,
+      "moneyline_away": -117,
+      "moneyline_home": -103
+    },
+    {
+      "away_team": "Quinnipiac",
+      "home_team": "Rider",
+      "predicted_winner": "Quinnipiac",
+      "win_probability": 76.3,
+      "confidence": "High",
+      "ev_rating": "Positive EV",
+      "spread": 0,
+      "moneyline_away": -227,
+      "moneyline_home": 184
+    },
+    {
+      "away_team": "NC State",
+      "home_team": "Miami (FL)",
+      "predicted_winner": "NC State",
+      "win_probability": 54.1,
+      "confidence": "Low",
+      "ev_rating": "Positive EV",
+      "spread": 0,
+      "moneyline_away": 401,
+      "moneyline_home": -526
+    },
+    {
+      "away_team": "Penn",
+      "home_team": "Michigan State",
+      "predicted_winner": "Michigan State",
+      "win_probability": 72.0,
+      "confidence": "High",
+      "ev_rating": "Neutral",
+      "spread": 0,
+      "moneyline_away": 2400,
+      "moneyline_home": -4999
+    },
+    {
+      "away_team": "San Diego State",
+      "home_team": "UCLA",
+      "predicted_winner": "UCLA",
+      "win_probability": 53.9,
+      "confidence": "Low",
+      "ev_rating": "Neutral",
+      "spread": 0,
+      "moneyline_away": 361,
+      "moneyline_home": -454
     }
   ]
 }
