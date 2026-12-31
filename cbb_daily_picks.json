@@ -1,371 +1,8 @@
 {
-  "generated_at": "2026-12-30 18:19:47 CST",
-  "date": "December 30, 2026",
-  "total_games": 57,
+  "generated_at": "2026-12-31 15:06:52 CST",
+  "date": "December 31, 2026",
+  "total_games": 38,
   "picks": [
-    {
-      "away_team": "Akron",
-      "home_team": "Massachusetts",
-      "predicted_winner": "Akron",
-      "win_probability": 67.2,
-      "confidence": "High",
-      "ev_rating": "Positive EV",
-      "spread": 0,
-      "moneyline_away": 200,
-      "moneyline_home": -270
-    },
-    {
-      "away_team": "ETSU",
-      "home_team": "Mercer",
-      "predicted_winner": "Mercer",
-      "win_probability": 78.2,
-      "confidence": "High",
-      "ev_rating": "Positive EV",
-      "spread": 0,
-      "moneyline_away": 179,
-      "moneyline_home": -238
-    },
-    {
-      "away_team": "Furman",
-      "home_team": "VMI",
-      "predicted_winner": "Furman",
-      "win_probability": 73.3,
-      "confidence": "High",
-      "ev_rating": "Neutral",
-      "spread": 0,
-      "moneyline_away": -714,
-      "moneyline_home": 450
-    },
-    {
-      "away_team": "Northern Illinois",
-      "home_team": "Youngstown State",
-      "predicted_winner": "Youngstown State",
-      "win_probability": 75.4,
-      "confidence": "High",
-      "ev_rating": "Positive EV",
-      "spread": 0,
-      "moneyline_away": -238,
-      "moneyline_home": 179
-    },
-    {
-      "away_team": "St. John's (NY)",
-      "home_team": "Providence",
-      "predicted_winner": "St. John's (NY)",
-      "win_probability": 72.3,
-      "confidence": "High",
-      "ev_rating": "Positive EV",
-      "spread": 0,
-      "moneyline_away": 188,
-      "moneyline_home": -243
-    },
-    {
-      "away_team": "Southern California",
-      "home_team": "Purdue",
-      "predicted_winner": "Purdue",
-      "win_probability": 76.9,
-      "confidence": "High",
-      "ev_rating": "Neutral",
-      "spread": 0,
-      "moneyline_away": 256,
-      "moneyline_home": -344
-    },
-    {
-      "away_team": "Tennessee Tech",
-      "home_team": "Wofford",
-      "predicted_winner": "Wofford",
-      "win_probability": 79.2,
-      "confidence": "High",
-      "ev_rating": "Positive EV",
-      "spread": 0,
-      "moneyline_away": 150,
-      "moneyline_home": -196
-    },
-    {
-      "away_team": "Colgate",
-      "home_team": "Bucknell",
-      "predicted_winner": "Colgate",
-      "win_probability": 79.4,
-      "confidence": "High",
-      "ev_rating": "Positive EV",
-      "spread": 0,
-      "moneyline_away": -153,
-      "moneyline_home": 120
-    },
-    {
-      "away_team": "Wright State",
-      "home_team": "Cleveland State",
-      "predicted_winner": "Wright State",
-      "win_probability": 79.4,
-      "confidence": "High",
-      "ev_rating": "Neutral",
-      "spread": 0,
-      "moneyline_away": -4999,
-      "moneyline_home": 1800
-    },
-    {
-      "away_team": "Milwaukee",
-      "home_team": "Detroit Mercy",
-      "predicted_winner": "Milwaukee",
-      "win_probability": 60.6,
-      "confidence": "Medium",
-      "ev_rating": "Positive EV",
-      "spread": 0,
-      "moneyline_away": 100,
-      "moneyline_home": -129
-    },
-    {
-      "away_team": "Robert Morris",
-      "home_team": "Purdue Fort Wayne",
-      "predicted_winner": "Purdue Fort Wayne",
-      "win_probability": 50.1,
-      "confidence": "Low",
-      "ev_rating": "Neutral",
-      "spread": 0,
-      "moneyline_away": 135,
-      "moneyline_home": -175
-    },
-    {
-      "away_team": "Green Bay",
-      "home_team": "Oakland",
-      "predicted_winner": "Oakland",
-      "win_probability": 72.6,
-      "confidence": "High",
-      "ev_rating": "Positive EV",
-      "spread": 0,
-      "moneyline_away": 100,
-      "moneyline_home": -129
-    },
-    {
-      "away_team": "IU Indianapolis",
-      "home_team": "Northern Kentucky",
-      "predicted_winner": "Northern Kentucky",
-      "win_probability": 78.4,
-      "confidence": "High",
-      "ev_rating": "Positive EV",
-      "spread": 0,
-      "moneyline_away": 150,
-      "moneyline_home": -196
-    },
-    {
-      "away_team": "The Citadel",
-      "home_team": "UNC Greensboro",
-      "predicted_winner": "UNC Greensboro",
-      "win_probability": 68.9,
-      "confidence": "High",
-      "ev_rating": "Neutral",
-      "spread": 0,
-      "moneyline_away": 380,
-      "moneyline_home": -588
-    },
-    {
-      "away_team": "Richmond",
-      "home_team": "George Mason",
-      "predicted_winner": "George Mason",
-      "win_probability": 68.5,
-      "confidence": "High",
-      "ev_rating": "Neutral",
-      "spread": 0,
-      "moneyline_away": 346,
-      "moneyline_home": -476
-    },
-    {
-      "away_team": "Saint Louis",
-      "home_team": "Fordham",
-      "predicted_winner": "Saint Louis",
-      "win_probability": 81.1,
-      "confidence": "High",
-      "ev_rating": "Positive EV",
-      "spread": 0,
-      "moneyline_away": -106,
-      "moneyline_home": -121
-    },
-    {
-      "away_team": "Rhode Island",
-      "home_team": "Saint Joseph's",
-      "predicted_winner": "Rhode Island",
-      "win_probability": 58.5,
-      "confidence": "Medium",
-      "ev_rating": "Positive EV",
-      "spread": 0,
-      "moneyline_away": 200,
-      "moneyline_home": -270
-    },
-    {
-      "away_team": "Davidson",
-      "home_team": "Duquesne",
-      "predicted_winner": "Duquesne",
-      "win_probability": 61.8,
-      "confidence": "Medium",
-      "ev_rating": "Positive EV",
-      "spread": 0,
-      "moneyline_away": -243,
-      "moneyline_home": 184
-    },
-    {
-      "away_team": "La Salle",
-      "home_team": "Dayton",
-      "predicted_winner": "Dayton",
-      "win_probability": 83.0,
-      "confidence": "High",
-      "ev_rating": "Positive EV",
-      "spread": 0,
-      "moneyline_away": 166,
-      "moneyline_home": -217
-    },
-    {
-      "away_team": "Duke",
-      "home_team": "Georgia Tech",
-      "predicted_winner": "Duke",
-      "win_probability": 72.7,
-      "confidence": "High",
-      "ev_rating": "Neutral",
-      "spread": 0,
-      "moneyline_away": -4999,
-      "moneyline_home": 1939
-    },
-    {
-      "away_team": "Tulane",
-      "home_team": "UAB",
-      "predicted_winner": "UAB",
-      "win_probability": 65.7,
-      "confidence": "High",
-      "ev_rating": "Positive EV",
-      "spread": 0,
-      "moneyline_away": 156,
-      "moneyline_home": -188
-    },
-    {
-      "away_team": "Stetson",
-      "home_team": "Little Rock",
-      "predicted_winner": "Little Rock",
-      "win_probability": 51.0,
-      "confidence": "Low",
-      "ev_rating": "Neutral",
-      "spread": 0,
-      "moneyline_away": 268,
-      "moneyline_home": -333
-    },
-    {
-      "away_team": "Colorado State",
-      "home_team": "Wisconsin",
-      "predicted_winner": "Wisconsin",
-      "win_probability": 71.1,
-      "confidence": "High",
-      "ev_rating": "Neutral",
-      "spread": 0,
-      "moneyline_away": 487,
-      "moneyline_home": -666
-    },
-    {
-      "away_team": "George Washington",
-      "home_team": "Loyola (IL)",
-      "predicted_winner": "George Washington",
-      "win_probability": 76.4,
-      "confidence": "High",
-      "ev_rating": "Positive EV",
-      "spread": 0,
-      "moneyline_away": -188,
-      "moneyline_home": 154
-    },
-    {
-      "away_team": "Xavier",
-      "home_team": "Georgetown",
-      "predicted_winner": "Xavier",
-      "win_probability": 51.4,
-      "confidence": "Low",
-      "ev_rating": "Neutral",
-      "spread": 0,
-      "moneyline_away": -123,
-      "moneyline_home": 102
-    },
-    {
-      "away_team": "Louisville",
-      "home_team": "Virginia Tech",
-      "predicted_winner": "Louisville",
-      "win_probability": 72.7,
-      "confidence": "High",
-      "ev_rating": "Positive EV",
-      "spread": 0,
-      "moneyline_away": -120,
-      "moneyline_home": 100
-    },
-    {
-      "away_team": "South Florida",
-      "home_team": "Tulsa",
-      "predicted_winner": "Tulsa",
-      "win_probability": 53.5,
-      "confidence": "Low",
-      "ev_rating": "Neutral",
-      "spread": 0,
-      "moneyline_away": 154,
-      "moneyline_home": -188
-    },
-    {
-      "away_team": "Virginia Commonwealth",
-      "home_team": "St. Bonaventure",
-      "predicted_winner": "Virginia Commonwealth",
-      "win_probability": 76.7,
-      "confidence": "High",
-      "ev_rating": "Positive EV",
-      "spread": 0,
-      "moneyline_away": -256,
-      "moneyline_home": 210
-    },
-    {
-      "away_team": "Lindenwood",
-      "home_team": "SIU-Edwardsville",
-      "predicted_winner": "Lindenwood",
-      "win_probability": 63.4,
-      "confidence": "Medium",
-      "ev_rating": "Positive EV",
-      "spread": 0,
-      "moneyline_away": 206,
-      "moneyline_home": -256
-    },
-    {
-      "away_team": "Morehead State",
-      "home_team": "UT-Martin",
-      "predicted_winner": "Morehead State",
-      "win_probability": 57.7,
-      "confidence": "Medium",
-      "ev_rating": "Positive EV",
-      "spread": 0,
-      "moneyline_away": 415,
-      "moneyline_home": -555
-    },
-    {
-      "away_team": "East Carolina",
-      "home_team": "Memphis",
-      "predicted_winner": "Memphis",
-      "win_probability": 64.3,
-      "confidence": "Medium",
-      "ev_rating": "Neutral",
-      "spread": 0,
-      "moneyline_away": 1180,
-      "moneyline_home": -1999
-    },
-    {
-      "away_team": "Southern Miss",
-      "home_team": "Georgia State",
-      "predicted_winner": "Georgia State",
-      "win_probability": 58.8,
-      "confidence": "Medium",
-      "ev_rating": "Neutral",
-      "spread": 0,
-      "moneyline_away": 262,
-      "moneyline_home": -333
-    },
-    {
-      "away_team": "Monmouth",
-      "home_team": "Stony Brook",
-      "predicted_winner": "Stony Brook",
-      "win_probability": 53.8,
-      "confidence": "Low",
-      "ev_rating": "Neutral",
-      "spread": 0,
-      "moneyline_away": 300,
-      "moneyline_home": -384
-    },
     {
       "away_team": "Arkansas State",
       "home_team": "James Madison",
@@ -374,19 +11,8 @@
       "confidence": "High",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": 136,
-      "moneyline_home": -163
-    },
-    {
-      "away_team": "Drexel",
-      "home_team": "William & Mary",
-      "predicted_winner": "William & Mary",
-      "win_probability": 77.5,
-      "confidence": "High",
-      "ev_rating": "Neutral",
-      "spread": 0,
-      "moneyline_away": 305,
-      "moneyline_home": -384
+      "moneyline_away": 309,
+      "moneyline_home": -454
     },
     {
       "away_team": "North Carolina A&T",
@@ -396,8 +22,19 @@
       "confidence": "High",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": 262,
-      "moneyline_home": -322
+      "moneyline_away": -1249,
+      "moneyline_home": 700
+    },
+    {
+      "away_team": "Florida Gulf Coast",
+      "home_team": "Central Arkansas",
+      "predicted_winner": "Central Arkansas",
+      "win_probability": 65.7,
+      "confidence": "High",
+      "ev_rating": "Positive EV",
+      "spread": 0,
+      "moneyline_away": -500,
+      "moneyline_home": 340
     },
     {
       "away_team": "Louisiana Tech",
@@ -407,8 +44,8 @@
       "confidence": "Low",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": -112,
-      "moneyline_home": -107
+      "moneyline_away": -4999,
+      "moneyline_home": 1600
     },
     {
       "away_team": "Louisiana",
@@ -418,8 +55,52 @@
       "confidence": "High",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": 102,
-      "moneyline_home": -123
+      "moneyline_away": 135,
+      "moneyline_home": -175
+    },
+    {
+      "away_team": "Jacksonville",
+      "home_team": "UT Arlington",
+      "predicted_winner": "UT Arlington",
+      "win_probability": 60.1,
+      "confidence": "Medium",
+      "ev_rating": "Positive EV",
+      "spread": 0,
+      "moneyline_away": -161,
+      "moneyline_home": 124
+    },
+    {
+      "away_team": "West Georgia",
+      "home_team": "Lipscomb",
+      "predicted_winner": "Lipscomb",
+      "win_probability": 81.8,
+      "confidence": "High",
+      "ev_rating": "Positive EV",
+      "spread": 0,
+      "moneyline_away": 220,
+      "moneyline_home": -294
+    },
+    {
+      "away_team": "Missouri State",
+      "home_team": "Sam Houston",
+      "predicted_winner": "Sam Houston",
+      "win_probability": 74.2,
+      "confidence": "High",
+      "ev_rating": "Neutral",
+      "spread": 0,
+      "moneyline_away": 309,
+      "moneyline_home": -454
+    },
+    {
+      "away_team": "North Florida",
+      "home_team": "Abilene Christian",
+      "predicted_winner": "Abilene Christian",
+      "win_probability": 66.5,
+      "confidence": "High",
+      "ev_rating": "Neutral",
+      "spread": 0,
+      "moneyline_away": 200,
+      "moneyline_home": -270
     },
     {
       "away_team": "Cal State Bakersfield",
@@ -429,8 +110,8 @@
       "confidence": "High",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": 184,
-      "moneyline_home": -227
+      "moneyline_away": 150,
+      "moneyline_home": -196
     },
     {
       "away_team": "Cal State Northridge",
@@ -438,10 +119,10 @@
       "predicted_winner": "Cal State Northridge",
       "win_probability": 58.0,
       "confidence": "Medium",
-      "ev_rating": "Positive EV",
+      "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": -126,
-      "moneyline_home": 104
+      "moneyline_away": -208,
+      "moneyline_home": 160
     },
     {
       "away_team": "Northeastern",
@@ -451,8 +132,8 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 263,
-      "moneyline_home": -333
+      "moneyline_away": 229,
+      "moneyline_home": -312
     },
     {
       "away_team": "Florida International",
@@ -462,8 +143,8 @@
       "confidence": "Low",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 136,
-      "moneyline_home": -163
+      "moneyline_away": 114,
+      "moneyline_home": -144
     },
     {
       "away_team": "South Alabama",
@@ -473,8 +154,8 @@
       "confidence": "Medium",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 321,
-      "moneyline_home": -400
+      "moneyline_away": 380,
+      "moneyline_home": -588
     },
     {
       "away_team": "Portland State",
@@ -484,8 +165,8 @@
       "confidence": "Low",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 213,
-      "moneyline_home": -263
+      "moneyline_away": 124,
+      "moneyline_home": -161
     },
     {
       "away_team": "Northern Arizona",
@@ -495,8 +176,19 @@
       "confidence": "High",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": -153,
-      "moneyline_home": 125
+      "moneyline_away": -120,
+      "moneyline_home": -109
+    },
+    {
+      "away_team": "Southeast Missouri State",
+      "home_team": "Eastern Illinois",
+      "predicted_winner": "Southeast Missouri State",
+      "win_probability": 54.6,
+      "confidence": "Low",
+      "ev_rating": "Neutral",
+      "spread": 0,
+      "moneyline_away": -181,
+      "moneyline_home": 150
     },
     {
       "away_team": "UC-San Diego",
@@ -506,8 +198,8 @@
       "confidence": "High",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": 185,
-      "moneyline_home": -227
+      "moneyline_away": 227,
+      "moneyline_home": -277
     },
     {
       "away_team": "Cal Poly",
@@ -517,8 +209,8 @@
       "confidence": "Low",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": -101,
-      "moneyline_home": -119
+      "moneyline_away": 100,
+      "moneyline_home": -120
     },
     {
       "away_team": "Marquette",
@@ -528,8 +220,19 @@
       "confidence": "High",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": 102,
-      "moneyline_home": -123
+      "moneyline_away": 108,
+      "moneyline_home": -129
+    },
+    {
+      "away_team": "Eastern Kentucky",
+      "home_team": "West Florida Argonauts",
+      "predicted_winner": "Eastern Kentucky",
+      "win_probability": 60.2,
+      "confidence": "Medium",
+      "ev_rating": "Positive EV",
+      "spread": 0,
+      "moneyline_away": -107,
+      "moneyline_home": -112
     },
     {
       "away_team": "Southern Utah",
@@ -539,8 +242,8 @@
       "confidence": "High",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": 216,
-      "moneyline_home": -270
+      "moneyline_away": 194,
+      "moneyline_home": -238
     },
     {
       "away_team": "Middle Tennessee",
@@ -550,8 +253,8 @@
       "confidence": "Medium",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": -107,
-      "moneyline_home": -113
+      "moneyline_away": 102,
+      "moneyline_home": -123
     },
     {
       "away_team": "Charlotte",
@@ -561,8 +264,8 @@
       "confidence": "High",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": -147,
-      "moneyline_home": 121
+      "moneyline_away": -149,
+      "moneyline_home": 124
     },
     {
       "away_team": "Western Kentucky",
@@ -572,8 +275,8 @@
       "confidence": "Medium",
       "ev_rating": "Positive EV",
       "spread": 0,
-      "moneyline_away": -126,
-      "moneyline_home": 104
+      "moneyline_away": -128,
+      "moneyline_home": 106
     },
     {
       "away_team": "UC Irvine",
@@ -583,8 +286,8 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": -434,
-      "moneyline_home": 345
+      "moneyline_away": -555,
+      "moneyline_home": 422
     },
     {
       "away_team": "Northern Colorado",
@@ -594,8 +297,8 @@
       "confidence": "Medium",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 177,
-      "moneyline_home": -217
+      "moneyline_away": 186,
+      "moneyline_home": -227
     },
     {
       "away_team": "Connecticut",
@@ -605,8 +308,19 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": -357,
-      "moneyline_home": 283
+      "moneyline_away": -416,
+      "moneyline_home": 330
+    },
+    {
+      "away_team": "North Texas",
+      "home_team": "Wichita State",
+      "predicted_winner": "Wichita State",
+      "win_probability": 75.1,
+      "confidence": "High",
+      "ev_rating": "Neutral",
+      "spread": 0,
+      "moneyline_away": 380,
+      "moneyline_home": -500
     },
     {
       "away_team": "Tennessee State",
@@ -616,8 +330,19 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": -312,
-      "moneyline_home": 248
+      "moneyline_away": -384,
+      "moneyline_home": 305
+    },
+    {
+      "away_team": "UCSB",
+      "home_team": "California Baptist",
+      "predicted_winner": "California Baptist",
+      "win_probability": 66.4,
+      "confidence": "High",
+      "ev_rating": "Positive EV",
+      "spread": 0,
+      "moneyline_away": -454,
+      "moneyline_home": 361
     },
     {
       "away_team": "Utah Tech",
@@ -627,8 +352,74 @@
       "confidence": "High",
       "ev_rating": "Neutral",
       "spread": 0,
-      "moneyline_away": 211,
-      "moneyline_home": -263
+      "moneyline_away": 209,
+      "moneyline_home": -256
+    },
+    {
+      "away_team": "Merrimack",
+      "home_team": "Manhattan",
+      "predicted_winner": "Merrimack",
+      "win_probability": 58.7,
+      "confidence": "Medium",
+      "ev_rating": "Neutral",
+      "spread": 0,
+      "moneyline_away": -163,
+      "moneyline_home": 136
+    },
+    {
+      "away_team": "Niagara",
+      "home_team": "Sacred Heart",
+      "predicted_winner": "Sacred Heart",
+      "win_probability": 69.2,
+      "confidence": "High",
+      "ev_rating": "Positive EV",
+      "spread": 0,
+      "moneyline_away": 154,
+      "moneyline_home": -188
+    },
+    {
+      "away_team": "Saint Peter's",
+      "home_team": "Quinnipiac",
+      "predicted_winner": "Quinnipiac",
+      "win_probability": 57.7,
+      "confidence": "Medium",
+      "ev_rating": "Neutral",
+      "spread": 0,
+      "moneyline_away": 156,
+      "moneyline_home": -188
+    },
+    {
+      "away_team": "Iona",
+      "home_team": "Siena",
+      "predicted_winner": "Siena",
+      "win_probability": 61.5,
+      "confidence": "Medium",
+      "ev_rating": "Neutral",
+      "spread": 0,
+      "moneyline_away": 266,
+      "moneyline_home": -333
+    },
+    {
+      "away_team": "Illinois-Chicago",
+      "home_team": "Belmont",
+      "predicted_winner": "Belmont",
+      "win_probability": 74.6,
+      "confidence": "High",
+      "ev_rating": "Positive EV",
+      "spread": 0,
+      "moneyline_away": -117,
+      "moneyline_home": -102
+    },
+    {
+      "away_team": "Fairfield",
+      "home_team": "Rider",
+      "predicted_winner": "Fairfield",
+      "win_probability": 74.8,
+      "confidence": "High",
+      "ev_rating": "Neutral",
+      "spread": 0,
+      "moneyline_away": -416,
+      "moneyline_home": 326
     }
   ]
 }
